@@ -4,3 +4,5 @@
 
 #### Mod Integrations
 * [[Avali]]
+* [[Familiars]]
+* [[InstruPlus]]
