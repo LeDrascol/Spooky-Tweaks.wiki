@@ -1,3 +1,6 @@
+#### Gameplay
+* [[Racial Bonuses]]
+
 #### Economy
 * [[Chip Tunes]]
 * [[Scrap Vending Machine]]
@@ -6,3 +9,4 @@
 * [[Avali]]
 * [[Familiars]]
 * [[InstruPlus]]
+* [[Restored Staves]]
