@@ -10,3 +10,4 @@
 * [[Familiars]]
 * [[InstruPlus]]
 * [[Restored Staves]]
+* [[Enhanced Storage]]
