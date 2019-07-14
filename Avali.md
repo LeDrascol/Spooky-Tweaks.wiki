@@ -10,3 +10,8 @@ The **Avali** are a custom race currently maintained by the [Avali Triage Team](
 * Grappling hook projectiles use rope physics like the Climbing Rope
 * Ship lockers cause items to age 80% more slowly
 * Avali Flag can be learned and crafted by any race
+* Crafting stations moved from basic crafting to inventor's table
+* Pickaxe consistency (no durability, level in tooltip)
+* Buffs to shield tiers 2-4
+* Bed uses a higher tier of regeneration (from 1 to 3)
+* Fixes for missing categories
