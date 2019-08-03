@@ -5,9 +5,6 @@
 * [[Chip Tunes]]
 * [[Scrap Vending Machine]]
 
-#### Mod Integrations
-* [[Avali]]
-* [[Familiars]]
-* [[InstruPlus]]
-* [[Restored Staves]]
-* [[Enhanced Storage]]
+#### Lore Changes
+* [[Human-Lore]]
+* [[Woggle-Lore]]

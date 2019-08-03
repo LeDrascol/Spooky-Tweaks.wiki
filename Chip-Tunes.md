@@ -1,23 +1,10 @@
-**Chip Tunes** replaces the [Mazebound64](https://starbounder.org/Mazebound64) arcade machine found in the outpost near the Beakeasy bar. It has been repurposed to sell playable instruments that would otherwise be found as random treasures or tenant gifts.
+**Chip Tunes** replaces the [Mazebound64](https://starbounder.org/Mazebound64) arcade machine found in the outpost near the Beakeasy bar. It has been repurposed to sell playable instruments that would otherwise be found as random treasures or tenant gifts. As of Update 6, the machine supports modded instruments.
 
-You can check if the shop exists with the following statement:
-```
-  {
-    "op": "test",
-    "path": "/spookyTweaksShop",
-    "value": true
-  }
-```
-
-
-> **Sell Rate**: 100%
+> **Shop Markup**: N/A (Crafting Shop)
 >
-> **Buy Rate**: N/A (Vending Machine)
+> **Buy Rate**: N/A (Crafting Shop)
 >
-> **Compatibility**: None; New shop object.
+> **Compatibility**: Uses recipes to add items. Supports integration.
 
 ### Item List:
 * See [Instruments List](https://starbounder.org/Music)
-
-### Integrations
-* [Instru+](https://steamcommunity.com/sharedfiles/filedetails/?id=1522930020) - Requires unreleased patch

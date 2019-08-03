@@ -25,9 +25,3 @@ Compensates for their weakness by oppressing other races through sheer force and
 **Hylotl** -
 As a race of aquatic mammals, they've adapted well to oceanic environments.
 * Swim boost
-
-### Modded Races
-**Familiar** -
-A race of 'fuzzy glow dudes' created by an [Ancient being](https://steamcommunity.com/id/Bitcoon). Their arcane body gives off natural light.
-* Emits a faint glowing aura
-* 20% more base energy
